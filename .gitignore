@@ -1,0 +1,22 @@
+# Visual Studio and local IDE state
+.vs/
+.idea/
+*.vcxproj.user
+*.suo
+
+# Build outputs
+x64/
+x86/
+Debug/
+Release/
+*.obj
+*.o
+*.exe
+*.dll
+*.lib
+*.pdb
+*.idb
+*.ilk
+*.tlog
+*.log
+/main
